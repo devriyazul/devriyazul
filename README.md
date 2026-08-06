@@ -23,8 +23,6 @@
 
 </div>
 
-
-
 # 🚀 About Me
 
 python
@@ -67,9 +65,6 @@ class Developer:
 
     def motto(self):
         return "Code • Learn • Build • Repeat 🚀"
-
-
-
 
 # 💫 What I'm Doing
 
@@ -324,8 +319,6 @@ text
 - 📦 REST APIs
 - 🔐 Security Best Practices
 - 🚀 Open Source
-
----
 
 # 📅 2026 Goals
 
