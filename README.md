@@ -1,4 +1,4 @@
-````markdown
+
 <div align="center">
 
 # 👋 Hi, I'm **RIYAZUL ISLAM**
@@ -23,11 +23,11 @@
 
 </div>
 
----
+
 
 # 🚀 About Me
 
-```python
+python
 class Developer:
 
     def __init__(self):
@@ -67,9 +67,9 @@ class Developer:
 
     def motto(self):
         return "Code • Learn • Build • Repeat 🚀"
-```
 
----
+
+
 
 # 💫 What I'm Doing
 
@@ -80,7 +80,7 @@ class Developer:
 - 🚀 Exploring Large Language Models
 - 💻 Contributing to Open Source
 
----
+
 
 # ⚡ Tech Stack
 
@@ -100,7 +100,7 @@ class Developer:
 
 </p>
 
----
+
 
 ## 🎨 Frontend
 
@@ -120,7 +120,7 @@ class Developer:
 
 </p>
 
----
+
 
 ## ⚙️ Backend
 
@@ -138,7 +138,7 @@ class Developer:
 
 </p>
 
----
+
 
 ## 🗄 Database
 
@@ -156,7 +156,6 @@ class Developer:
 
 </p>
 
----
 
 ## ☁ Cloud & DevOps
 
@@ -176,7 +175,6 @@ class Developer:
 
 </p>
 
----
 
 ## 🛠 Tools
 
@@ -194,7 +192,7 @@ class Developer:
 
 </p>
 
----
+
 
 ## 🤖 AI
 
@@ -207,17 +205,15 @@ class Developer:
 - Gemini API
 - Vector Databases
 
----
+
 
 <div align="center">
 
 ### ⭐ "Turning ideas into reality through code."
 
 </div>
-````
 
-````markdown id="k8n4zp"
----
+
 
 # 📊 GitHub Analytics
 
@@ -237,7 +233,7 @@ class Developer:
 
 </div>
 
----
+
 
 # 📈 Contribution Graph
 
@@ -247,7 +243,7 @@ class Developer:
 
 </div>
 
----
+
 
 # 🏆 GitHub Trophies
 
@@ -257,7 +253,7 @@ class Developer:
 
 </div>
 
----
+
 
 # ⚡ Developer Metrics
 
@@ -276,11 +272,10 @@ class Developer:
 
 </div>
 
----
 
 # 🎯 Coding Activity
 
-```text
+text
 Python          ████████████████████░░   85%
 
 JavaScript      ███████████████░░░░░░   65%
@@ -290,13 +285,13 @@ TypeScript      ████████████░░░░░░░░░ 
 HTML/CSS        ███████████████████░░   80%
 
 SQL             ██████████████░░░░░░░   60%
-```
 
----
+
+
 
 # 💻 Development Workflow
 
-```text
+text
 💡 Idea
    │
    ▼
@@ -316,9 +311,8 @@ SQL             ██████████████░░░░░░░ 
    │
    ▼
 🔄 Continuous Improvement
-```
 
----
+
 
 # 🌟 Highlights
 
@@ -343,7 +337,7 @@ SQL             ██████████████░░░░░░░ 
 - ✅ Build Scalable APIs
 - ✅ Publish Useful Developer Tools
 
----
+
 
 # 🎖 Achievement Badges
 
@@ -361,7 +355,7 @@ SQL             ██████████████░░░░░░░ 
 
 </p>
 
----
+
 
 # 💬 Favorite Quote
 
@@ -373,11 +367,7 @@ SQL             ██████████████░░░░░░░ 
 
 </div>
 
----
 
-````
-````markdown id="p3m8xv"
----
 
 # 🚀 Featured Projects
 
@@ -394,7 +384,7 @@ SQL             ██████████████░░░░░░░ 
 
 </div>
 
----
+
 
 # 📌 Pinned Repositories
 
@@ -405,7 +395,7 @@ SQL             ██████████████░░░░░░░ 
 - ⭐ API Boilerplate
 - ⭐ Open Source Projects
 
----
+
 
 # 🌐 Connect With Me
 
@@ -433,17 +423,16 @@ SQL             ██████████████░░░░░░░ 
 
 </p>
 
----
+
 
 # 🐍 GitHub Contribution Snake
 
 > To enable this animation, create the workflow below in:
 
-```text
+text
 .github/workflows/snake.yml
-```
 
-```yaml
+yaml
 name: Generate Snake
 
 on:
@@ -472,17 +461,17 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
+
 
 Then display it in your README:
 
-```html
+html
 <p align="center">
 <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
 </p>
-```
 
----
+
+
 
 # 💼 Current Focus
 
@@ -493,7 +482,7 @@ Then display it in your README:
 - 🔒 Cyber Security
 - 📚 Open Source Contributions
 
----
+
 
 # 📚 Currently Learning
 
@@ -505,13 +494,13 @@ Then display it in your README:
 - System Design
 - Microservices
 
----
+
 
 # 💡 Fun Fact
 
 > I enjoy turning ideas into real software and learning something new every day.
 
----
+
 
 # ⭐ Support My Work
 
@@ -522,13 +511,11 @@ If you find my projects useful:
 - 🐛 Report issues
 - 💡 Suggest new features
 
----
 
 # 💬 Random Developer Quote
 
 > **"The best way to predict the future is to invent it." — Alan Kay**
 
----
 
 <div align="center">
 
@@ -539,5 +526,5 @@ If you find my projects useful:
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:00C6FF,100:0072FF"/>
 
 </div>
-````
+
 
