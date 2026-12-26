@@ -1,153 +1,69 @@
-<div align="center">
-
-# 👋 Hi, I'm Riyazul Islam
-
-### 🚀 Software Developer • Python Developer • AI & Automation Enthusiast
+<img src="assets/banner.svg" width="100%" alt="banner" />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devriyazul&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/devriyazul?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/github/stars/devriyazul?style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/YOUR-USERNAME?label=Followers&style=for-the-badge&logo=github&color=0ea5e9" />
+  <img src="https://img.shields.io/github/stars/YOUR-USERNAME?label=Total%20Stars&style=for-the-badge&logo=github&color=f59e0b" />
 </p>
 
-</div>
+<img src="assets/divider.svg" width="100%" />
 
----
-
-# 💫 About Me
-
-- 🇧🇩 From Bangladesh
-- 💻 Passionate Software Developer
-- 🐍 Python Developer
-- 🤖 AI & Automation Enthusiast
-- 🌱 Currently learning FastAPI, Docker & Cloud
-- 🚀 Goal: Build useful AI products and contribute to Open Source
-
----
-
-# 🛠 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,java"/>
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap"/>
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,flask"/>
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,firebase,sqlite"/>
-</p>
-
-### DevOps & Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,aws"/>
-</p>
-
----
-
-# 📊 GitHub Stats
+<h2 align="center">👨‍💻 About Me</h2>
 
 <p align="center">
+  <img src="assets/about.svg" width="90%" alt="about me" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=devriyazul&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img src="assets/divider.svg" width="100%" />
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=devriyazul&theme=tokyonight&hide_border=true"/>
+<h2 align="center">🛠️ Skills &amp; Tools</h2>
 
+<p align="center">
+  <img src="assets/skills.svg" width="90%" alt="skills" />
 </p>
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devriyazul&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,git,github,vscode,figma,npm,vercel&perline=12" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
-# 🏆 GitHub Trophy
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=devriyazul&theme=tokyonight&no-frame=true&margin-w=10"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </p>
-
----
-
-# 📈 Contribution Graph
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=devriyazul&theme=tokyo-night"/>
-
+  <img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true&background=0D1117" />
 </p>
 
----
-
-# 🚀 Featured Projects
-
-| Project | Description |
-|----------|-------------|
-| 🤖 AI Projects | AI Chatbots & AI Tools |
-| ⚙️ Automation | Python Automation Scripts |
-| 🌐 Web Apps | Full Stack Web Applications |
-| 📦 APIs | REST API Development |
-| 🐍 Python | Utilities & Desktop Apps |
-
----
-
-# 📚 Currently Learning
-
-- Artificial Intelligence
-- Machine Learning
-- FastAPI
-- Docker
-- AWS
-- Kubernetes
-
----
-
-# 📫 Connect With Me
-
-<p>
-
-<a href="mailto:your-email@example.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://github.com/devriyazul">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/your-linkedin">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=00f7ff&line=a855f7&point=ff4ecd" width="95%" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
-# 💬 Quote
+<h2 align="center">🐍 Contribution Snake</h2>
 
-> **"Code. Learn. Build. Repeat."**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake-dark.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake.svg" width="95%" />
+  </picture>
+</p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
-<div align="center">
+<h2 align="center">🤝 Let's Connect</h2>
 
-### ⭐ Thanks for visiting my GitHub Profile!
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://facebook.com/YOUR-FACEBOOK"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://twitter.com/YOUR-TWITTER"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+</p>
 
-</div>
+<img src="assets/footer.svg" width="100%" alt="footer" />
