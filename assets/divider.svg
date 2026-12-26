@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44">
+<defs><filter id="neon" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00fff2"/><stop offset="0.5" stop-color="#a855f7"/><stop offset="1" stop-color="#ff00aa"/></linearGradient></defs>
+<path d="M0 22 H260 L280 22 L292 4 L308 40 L322 10 L332 22 H520 L540 22 L552 2 L568 42 L582 12 L592 22 H900" fill="none" stroke="url(#g)" stroke-opacity="0.25" stroke-width="2"/>
+<path d="M0 22 H260 L280 22 L292 4 L308 40 L322 10 L332 22 H520 L540 22 L552 2 L568 42 L582 12 L592 22 H900" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="18 82" filter="url(#neon)">
+  <animate attributeName="stroke-dashoffset" from="0" to="-100" dur="3s" repeatCount="indefinite"/></path>
+</svg>
